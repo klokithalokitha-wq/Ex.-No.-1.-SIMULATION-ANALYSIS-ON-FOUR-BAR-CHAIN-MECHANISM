@@ -30,6 +30,7 @@
 
 ## Output:
 <img width="1600" height="900" alt="empd exp 1" src="https://github.com/user-attachments/assets/32aff5f4-e50f-4895-b5c4-d28304718e7a" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/d085682a-4511-48fc-8418-1745f92f71c8" />
 
 
 ### Name:K.Lokitha
